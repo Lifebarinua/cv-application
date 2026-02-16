@@ -1,0 +1,28 @@
+/* App container */
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* App title */
+.app-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Preview toggle button */
+.preview-button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #0077ff;
+  color: white;
+  font-weight: bold;
+}
